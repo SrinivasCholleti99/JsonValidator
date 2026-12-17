@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"JSON Validator AI","version":"2.0.0","description":"Validate and repair JSON against a JSON Schema with Gemini streamed output and one recovery attempt.","permissions":[],"host_permissions":["http://127.0.0.1:3000/*"],"action":{"default_title":"JSON Validator AI","default_popup":"popup.html"}}

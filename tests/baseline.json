@@ -1,0 +1,42 @@
+[
+  {
+    "id": "T01",
+    "input": "{\"name\":\"Asha\",\"age\":24,\"active\":true}"
+  },
+  {
+    "id": "T02",
+    "input": "{\"name\":\"Ravi\",\"age\":\"25\",\"active\":true}"
+  },
+  {
+    "id": "T03",
+    "input": "{\"name\":\"Meena\",\"active\":false}"
+  },
+  {
+    "id": "T04",
+    "input": "{\"name\":\"John\",\"age\":-4,\"active\":true}"
+  },
+  {
+    "id": "T05",
+    "input": "{\"name\":\"Sam\",\"age\":32,\"active\":\"yes\"}"
+  },
+  {
+    "id": "T06",
+    "input": "{name: \"Dev\", age: 22, active: true}"
+  },
+  {
+    "id": "T07",
+    "input": "{\"name\":\"Pat\",\"age\":29,\"active\":true,\"extra\":1}"
+  },
+  {
+    "id": "T08",
+    "input": "{\"name\":null,\"age\":27,\"active\":false}"
+  },
+  {
+    "id": "T09",
+    "input": "{\"name\":\"Kiran\",\"age\":31,\"active\":true"
+  },
+  {
+    "id": "T10",
+    "input": "{\"name\":\"Priya\",\"age\":0,\"active\":false}"
+  }
+]
